@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap');
+
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+.section-title {
+    font-family: 'Playfair Display', sans-serif;
+}
+
+/* Hero */
+.hero-bg {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.55)), 
+                      url('https://assets.revistacultivar.com.br/c53ed-colheitadeira-de-arroz-new-holland.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+/* Cards */
+.pilar-card {
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.pilar-card:hover {
+    transform: translateY(-15px) scale(1.03);
+    box-shadow: 0 30px 60px -15px rgb(16 185 129 / 0.3);
+}
+
+/* Vídeos */
+.video-container {
+    position: relative;
+    padding-top: 56.25%; /* Proporção 16:9 */
+}
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+
+/* Animações */
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.9s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+.animate-on-scroll.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Navegação */
+.nav-link {
+    position: relative;
+}
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: #10b981;
+    transition: width 0.3s ease;
+}
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* Outros efeitos */
+.shadow-glow {
+    box-shadow: 0 10px 30px -10px rgb(16 185 129);
+}
